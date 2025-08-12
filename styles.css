@@ -1,0 +1,24 @@
+h1 {
+  font-size: 40px;
+  color: #242424;
+  margin-bottom: 20px;
+  text-align: center;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  border: #ccc 2px solid;
+  padding: 30px;
+  text-align: left;
+}
+
+footer {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+  text-align: center;
+}
